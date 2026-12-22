@@ -1,6 +1,24 @@
-# Frontend
+# Week 8 Assignment — Full-Stack To-Do Application
 
-React + Vite client folder.
+This repository is organized into separate `frontend` and `backend` folders.
 
-Install dependencies with `npm install`, then start the development server with `npm run dev`.
-The frontend API base URL can be configured in `src/services/api.js`.
+## Project structure
+
+- `frontend/` — React + Vite client
+- `backend/` — Express REST API
+- `backend/.env.example` — environment variable template
+
+## Getting started
+
+### Backend
+1. Open a terminal in `backend/`.
+2. Run `npm install`.
+3. Copy `.env.example` to `.env` and add your own MongoDB connection string and JWT secret.
+4. Run `npm run dev`.
+
+### Frontend
+1. Open another terminal in `frontend/`.
+2. Run `npm install`.
+3. Run `npm run dev`.
+
+Do not upload `.env` or real secrets to GitHub. See each folder's README for details.
